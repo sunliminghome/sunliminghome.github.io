@@ -221,6 +221,93 @@ $(document).ready(function () {
 
 
 
+<style type="text/css">
+.research-interests {
+  margin: 1.5em 0 2.75em;
+}
+.research-interests-title {
+  margin-bottom: 0.9em;
+  color: #2c3e50;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.keyword-cloud {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.45em 0.75em;
+  padding: 0.75em 0;
+  text-align: center;
+}
+.keyword-cloud .keyword {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0;
+  color: #317eac;
+  background: transparent;
+  font-weight: 400;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+.keyword-cloud .keyword:nth-child(4n+2) {
+  color: #2c3e50;
+}
+.keyword-cloud .keyword:nth-child(4n+3) {
+  color: #347b63;
+}
+.keyword-cloud .keyword:nth-child(4n) {
+  color: #6f5f94;
+}
+.keyword-cloud .keyword-5 {
+  font-size: 2.05em;
+  font-weight: 500;
+}
+.keyword-cloud .keyword-4 {
+  font-size: 1.68em;
+  font-weight: 500;
+}
+.keyword-cloud .keyword-3 {
+  font-size: 1.38em;
+}
+.keyword-cloud .keyword-2 {
+  font-size: 1.14em;
+}
+.keyword-cloud .keyword-1 {
+  font-size: 0.96em;
+}
+@media (max-width: 600px) {
+  .keyword-cloud {
+    gap: 0.3em 0.48em;
+    padding: 0.5em 0;
+  }
+  .keyword-cloud .keyword {
+    white-space: normal;
+  }
+  .keyword-cloud .keyword-5 {
+    font-size: 1.45em;
+  }
+  .keyword-cloud .keyword-4 {
+    font-size: 1.28em;
+  }
+  .keyword-cloud .keyword-3 {
+    font-size: 1.12em;
+  }
+  .keyword-cloud .keyword-2 {
+    font-size: 0.95em;
+  }
+  .keyword-cloud .keyword-1 {
+    font-size: 0.82em;
+  }
+}
+</style>
+
 </head>
 
 <body>
@@ -269,114 +356,157 @@ $(document).ready(function () {
 </div>
 
 
-<div id="preprint" class="section level2">
-<h2>Preprint</h2>
+<div class="research-interests" aria-labelledby="research-interests-title">
+<p id="research-interests-title" class="research-interests-title">Research Interests</p>
+<div class="keyword-cloud" role="list" aria-label="Research interests extracted from publication titles and associated PDFs">
+<span class="keyword keyword-5" role="listitem">Conformal geometry</span>
+<span class="keyword keyword-3" role="listitem">Quantitative stability</span>
+<span class="keyword keyword-5" role="listitem">Mean curvature</span>
+<span class="keyword keyword-2" role="listitem">Bubble towers</span>
+<span class="keyword keyword-3" role="listitem">Yamabe problem</span>
+<span class="keyword keyword-3" role="listitem">T-curvature</span>
+<span class="keyword keyword-3" role="listitem">Ancient solutions</span>
+<span class="keyword keyword-3" role="listitem">Sobolev inequalities</span>
+<span class="keyword keyword-5" role="listitem">Scalar curvature</span>
+<span class="keyword keyword-3" role="listitem">Harmonic maps</span>
+<span class="keyword keyword-3" role="listitem">Q-curvature</span>
+<span class="keyword keyword-3" role="listitem">Blow-up analysis</span>
+<span class="keyword keyword-4" role="listitem">Unit ball</span>
+<span class="keyword keyword-3" role="listitem">Nondegeneracy</span>
+<span class="keyword keyword-4" role="listitem">Curvature flows</span>
+<span class="keyword keyword-3" role="listitem">Paneitz operator</span>
+<span class="keyword keyword-3" role="listitem">Nodal solutions</span>
+<span class="keyword keyword-3" role="listitem">Manifolds with boundary</span>
+<span class="keyword keyword-2" role="listitem">Energy-critical heat equation</span>
+<span class="keyword keyword-4" role="listitem">Conformal metrics</span>
+<span class="keyword keyword-3" role="listitem">Extremal metrics</span>
+<span class="keyword keyword-2" role="listitem">Brezis-Nirenberg problem</span>
+<span class="keyword keyword-3" role="listitem">Yamabe flow</span>
+<span class="keyword keyword-3" role="listitem">Classification theorems</span>
+<span class="keyword keyword-2" role="listitem">Elliptic PDE</span>
+<span class="keyword keyword-2" role="listitem">Sobolev trace inequalities</span>
+<span class="keyword keyword-2" role="listitem">Half-harmonic maps</span>
+<span class="keyword keyword-2" role="listitem">Hardy-Sobolev inequality</span>
+<span class="keyword keyword-2" role="listitem">Sharp constants</span>
+<span class="keyword keyword-1" role="listitem">Fractional equations</span>
+<span class="keyword keyword-1" role="listitem">Degenerate operators</span>
+<span class="keyword keyword-1" role="listitem">Higher-order equations</span>
+</div>
+</div>
+
+<div id="preprints" class="section level2">
+<h2>Preprints</h2>
 <ul>
-<li>Liming Sun, Jun-cheng Wei, Wen Yang, <em>On Brezis’ First Open
+<li><p>Liming Sun, Heming Wang, Shihong Zhang, <em>Conformal Metrics on
+the Unit Ball with Constant <span class="math inline">\(Q\)</span>-Curvature,
+Constant <span class="math inline">\(T\)</span>-Curvature, and Minimal
+Boundary</em>, <a
+href="https://arxiv.org/abs/2608.23106">arXiv:2608.23106</a>.</p></li>
+<li><p>Yuanli Li, Liming Sun, <em>Planar Doubling Nodal Solutions to the
+Yamabe Equation with Maximal Rank</em>, <a
+href="https://arxiv.org/abs/2604.02978">arXiv:2604.02978</a>.</p></li>
+<li><p>Pak Tung Ho, Cheikh Birahim Ndiaye, Liming Sun, Heming Wang,
+<em>Prescribed <span class="math inline">\(T\)</span>-Curvature Flow on
+the Four-Dimensional Unit Ball</em>, <a
+href="https://arxiv.org/abs/2601.22934">arXiv:2601.22934</a>.</p></li>
+<li><p>Liming Sun, Jun-cheng Wei, Wen Yang, <em>On Brezis’ First Open
 Problem: A Complete Solution</em>, <a
-href="https://www.arxiv.org/abs/2503.06904">arXiv:2503.06904</a>.</li>
+href="https://www.arxiv.org/abs/2503.06904">arXiv:2503.06904</a>.</p></li>
 </ul>
 </div>
-<div id="higher-orderdegenerate-elliptic-equations"
-class="section level2">
-<h2>Higher-order/degenerate elliptic equations</h2>
+<div id="published" class="section level2">
+<h2>Published</h2>
 <ul>
-<li><p>Liming Sun, Jingang Xiong, <a
-href="https://www.sciencedirect.com/science/article/abs/pii/S0022123616302300"><em>Classification
-theorems for solutions of higher order boundary conformally invariant
-problems, I</em></a>, J. Funct. Anal. 271 (2016) 3727–3764.</p></li>
-<li><p>Jingbo Dou, Liming Sun, Lei Wang, Meijun Zhu, <a
-href="https://www.sciencedirect.com/science/article/abs/pii/S0022123621003761"><em>Divergent
-operator with degeneracy and related sharp inequalities.</em></a>, J.
-Funct. Anal. 282 (2022).</p></li>
+<li><p>Tongtong Li, Liming Sun, Shumao Wang, <a
+href="https://doi.org/10.1007/s00526-026-03322-4"><em>A slow blow-up
+solution for the four dimensional energy critical semilinear heat
+equation</em></a>, Calculus of Variations and Partial Differential
+Equations 65(5), 142 (2026).</p></li>
+<li><p>Liming Sun, Jun-cheng Wei, Wen Yang, <a
+href="https://doi.org/10.1142/S0219199726400031"><em>On the 3-D
+Brezis–Nirenberg problem with small parameter</em></a>, Communications in
+Contemporary Mathematics 28(5), 1–34 (2026).</p></li>
+<li><p>Kyeongsu Choi, Liming Sun, <a
+href="https://doi.org/10.1016/j.jfa.2025.110865"><em>Classification
+of ancient flows by sub-affine-critical powers of curvature in <span
+class="math inline">\(\mathbb{R}^2\)</span></em></a>, Journal of Functional
+Analysis 288(9), 110865 (2025).</p></li>
+<li><p>Bin Deng, Liming Sun, Jun-cheng Wei, <a
+href="https://doi.org/10.1215/00127094-2024-0026"><em>Sharp quantitative
+estimates of Struwe’s decomposition</em></a>, Duke Mathematical Journal
+174(1), 159–228 (2025).</p></li>
+<li><p>Liming Sun, Lei Wang, <a
+href="https://doi.org/10.1112/jlms.70086"><em>Attainability of the best
+constant of Hardy–Sobolev inequality with full boundary
+singularities</em></a>, Journal of the London Mathematical Society 111(2),
+1–42 (2025).</p></li>
 <li><p>Cheikh B. Ndiaye, Liming Sun, <a
 href="https://link.springer.com/article/10.1007/s00526-024-02787-5"><em>Remarks
 on extremals of sharp Sobolev trace inequalities on the unit
 balls</em></a>, Calc. Var. 63, 181 (2024).</p></li>
-<li><p>Liming Sun, Lei Wang, <a
-href="https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/jlms.70086"><em>Attainability
-of the best constant of Hardy-Sobolev inequality with full boundary
-singularities</em></a>, J. London Math. Soc., 111(2025)</p></li>
-</ul>
-</div>
-<div id="quantitative-stability-of-sobolev-type-inequalities"
-class="section level2">
-<h2>Quantitative stability of Sobolev type inequalities</h2>
-<ul>
 <li><p>Bin Deng, Liming Sun, Jun-cheng Wei, <a
-href="https://link.springer.com/article/10.1007/s00526-024-02712-w"><em>Quantitative
+href="https://doi.org/10.1007/s00526-024-02712-w"><em>Quantitative
 stability of harmonic maps from <span
 class="math inline">\(\mathbb{R}^2\)</span> to <span
-class="math inline">\(\mathbb{S}^2\)</span> with higher degree</em></a>,
-Calc. Var. 63, 101 (2024).</p></li>
+class="math inline">\(\mathbb{S}^2\)</span> with a higher degree</em></a>,
+Calculus of Variations and Partial Differential Equations 63(4), 101
+(2024).</p></li>
 <li><p>Bin Deng, Liming Sun, Jun-cheng Wei, <a
-href="https://www.sciencedirect.com/science/article/pii/S0001870823001226"><em>Non-degeneracy
+href="https://doi.org/10.1016/j.aim.2023.108979"><em>Non-degeneracy
 and quantitative stability of half-harmonic maps from ℝ to 𝕊</em></a>,
-Adv. Math. 420 (2023).</p></li>
-<li><p>Bin Deng, Liming Sun, Jun-cheng Wei, <a
-href="https://projecteuclid.org/journals/duke-mathematical-journal/volume-174/issue-1/Sharp-quantitative-estimates-of-Struwes-decomposition/10.1215/00127094-2024-0026.full"><em>Sharp
-quantitative estimates of Struwe’s Decomposition</em></a>, Duke Math. J.
-174(1): 159-228 (2025).</p></li>
-</ul>
-</div>
-<div id="geometric-flows" class="section level2">
-<h2>Geometric Flows</h2>
-<ul>
-<li><p>Tongtong Li, Liming Sun, Shumao Wang, <em>A slow blow up solution
-for the four dimensional energy critical semi linear heat equation</em>,
-<a
-href="https://arxiv.org/abs/2204.11201">arXiv:2204.11201</a>.</p></li>
+Advances in Mathematics 420, 108979 (2023).</p></li>
+<li><p>Jingbo Dou, Liming Sun, Lei Wang, Meijun Zhu, <a
+href="https://doi.org/10.1016/j.jfa.2021.109294"><em>Divergent operator
+with degeneracy and related sharp inequalities</em></a>, Journal of
+Functional Analysis 282(2), 109294 (2022).</p></li>
 <li><p>Liming Sun, Jun-cheng Wei, Qidi Zhang, <a
-href="https://link.springer.com/article/10.1007/s00526-022-02296-3#citeas"><em>Bubble
+href="https://doi.org/10.1007/s00526-022-02296-3"><em>Bubble
 towers in the ancient solution of energy-critical heat
-equation</em></a>, Calc. Var. PDE 61, 200 (2022).</p></li>
+equation</em></a>, Calculus of Variations and Partial Differential
+Equations 61(6), 1–47 (2022).</p></li>
 <li><p>Kyeongsu Choi, Liming Sun, <a
-href="https://www.sciencedirect.com/science/article/pii/S0022123625000473"><em>Classification
-of ancient flows by sub-affine-critical powers of curvature in <span
-class="math inline">\(\mathbb{R}^2\)</span></em></a>, Journal of
-Functional Analysis, (2025), 110865.</p></li>
-<li><p>Kyeongsu Choi, Liming Sun, <a
-href="https://www.sciencedirect.com/science/article/pii/S0362546X21002625"><em>Ancient
+href="https://doi.org/10.1016/j.na.2021.112673"><em>Ancient
 finite entropy flows by powers of curvature in <span
-class="math inline">\(\mathbb{R}^2\)</span></em></a>, Nonlinear Anal.
-216(2022).</p></li>
-<li><p>Joel Spruck, Liming Sun, <a
-href="https://link.springer.com/article/10.1007/s12220-020-00427-w#citeas"><em>Convexity
-of 2-convex translating solitons to the mean curvature flow in <span
-class="math inline">\(\mathbb{R}^{n+1}\)</span></em></a>, J. Geom. Anal.
-(2020).</p></li>
-</ul>
-</div>
-<div id="boundaryfractional-yamabe-problem" class="section level2">
-<h2>Boundary/fractional Yamabe problem</h2>
-<ul>
-<li><p>Sergio Almaraz, Liming Sun, <a
-href="https://arxiv.org/abs/1604.06789"><em>Convergence of the Yamabe
-flow on manifolds with minimal boundary</em></a>. Ann. Scuola Norm. Sup.
-Pisa Cl. Sci. (2020) 1197-1272.</p></li>
-<li><p>Xuezhang Chen, Yuping Ruan, Liming Sun, <a
-href="https://www.sciencedirect.com/science/article/abs/pii/S0001870819304700?via%3Dihub"><em>The
-Han-Li conjecture in constant scalar curvature and constant boundary
-mean curvature problem on compact manifolds</em></a>, Adv. Math. 358
-(2019) 106854.</p></li>
-<li><p>Xuezhang Chen, Pak Tung Ho, Liming Sun, <a
-href="https://link.springer.com/article/10.1007%2Fs10455-017-9570-4"><em>Prescribed
-scalar curvature plus mean curvature flows in compact manifolds with
-boundary of negative conformal invariant</em></a>, Ann. Glob. Anal.
-Geom. 53 (2016) 121–150.</p></li>
-<li><p>Hardy Chan, Yannick Sire, Liming Sun, <a
-href="https://journals.sns.it/index.php/annaliscienze/article/view/946"><em>Convergence
-of the fractional Yamabe flow for a class of initial data</em></a>. Ann.
-Scuola Norm. Sup. Pisa Cl. Sci. XXI(2020)</p></li>
-<li><p>Xuezhang Chen, Liming Sun, <a
-href="https://www.worldscientific.com/doi/abs/10.1142/S0219199718500219"><em>Existence
-of conformal metrics with constant scalar curvature and constant
-boundary mean curvature on compact manifolds</em></a>, Commun. Contemp.
-Math. 21 (2019) 1850021.</p></li>
+class="math inline">\(\mathbb{R}^2\)</span></em></a>, Nonlinear Analysis,
+Theory, Methods and Applications 216, 1–19 (2022).</p></li>
 <li><p>Cheikh Birahim Ndiaye, Yannick Sire, Liming Sun, <a
-href="https://msp.org/pjm/2021/314-1/pjm-v314-n1-p05-s.pdf"><em>Uniformization
-Theorems: Between Yamabe and Paneitz,</em></a> Pacific J. Math, 314
-(2021), No. 1, 115–159.</p></li>
+href="https://doi.org/10.2140/pjm.2021.314.115"><em>Uniformization
+theorems: Between Yamabe and Paneitz</em></a>, Pacific Journal of
+Mathematics 314(1), 115–159 (2021).</p></li>
+<li><p>Joel Spruck, Liming Sun, <a
+href="https://doi.org/10.1007/s12220-020-00427-w"><em>Convexity of
+2-convex translating solitons to the mean curvature flow in <span
+class="math inline">\(\mathbb{R}^{n+1}\)</span></em></a>, Journal of
+Geometric Analysis 31(4), 4074–4091 (2021).</p></li>
+<li><p>Sergio Almaraz, Liming Sun, <a
+href="https://doi.org/10.2422/2036-2145.201608_001"><em>Convergence of
+the Yamabe flow on manifolds with minimal boundary</em></a>, Annali della
+Scuola Normale Superiore di Pisa, 1197–1272 (2020).</p></li>
+<li><p>Hardy Chan, Yannick Sire, Liming Sun, <a
+href="https://doi.org/10.2422/2036-2145.201809_007"><em>Convergence of
+the fractional Yamabe flow for a class of initial data</em></a>, Annali
+della Scuola Normale Superiore di Pisa - Classe di Scienze, 1703–1740
+(2020).</p></li>
+<li><p>Xuezhang Chen, Yuping Ruan, Liming Sun, <a
+href="https://doi.org/10.1016/j.aim.2019.106854"><em>The
+Han-Li conjecture in constant scalar curvature and constant boundary
+mean curvature problem on compact manifolds</em></a>, Advances in
+Mathematics 358, 106854 (2019).</p></li>
+<li><p>Xuezhang Chen, Liming Sun, <a
+href="https://doi.org/10.1142/S0219199718500219"><em>Existence
+of conformal metrics with constant scalar curvature and constant
+boundary mean curvature on compact manifolds</em></a>, Communications in
+Contemporary Mathematics 21(3), 1850021 (2019).</p></li>
+<li><p>Xuezhang Chen, Pak Tung Ho, Liming Sun, <a
+href="https://doi.org/10.1007/s10455-017-9570-4"><em>Prescribed scalar
+curvature plus mean curvature flows in compact manifolds with boundary
+of negative conformal invariant</em></a>, Annals of Global Analysis and
+Geometry 53(1), 121–150 (2018).</p></li>
+<li><p>Liming Sun, Jingang Xiong, <a
+href="https://doi.org/10.1016/j.jfa.2016.08.020"><em>Classification
+theorems for solutions of higher order boundary conformally invariant
+problems, I</em></a>, Journal of Functional Analysis 271(12), 3727–3764
+(2016).</p></li>
 </ul>
 </div>
 
